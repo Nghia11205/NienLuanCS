@@ -1,0 +1,18 @@
+# ============================================================
+# requirements.txt - Danh sách thư viện cần thiết cho dự án
+# Cài đặt: pip install -r requirements.txt
+# ============================================================
+
+# Giao diện web
+streamlit>=1.28.0
+
+# Xử lý dữ liệu bảng & đọc file Excel
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# NLP Tiếng Việt
+underthesea>=6.8.0

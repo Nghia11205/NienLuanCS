@@ -1,0 +1,37 @@
+# ============================================================
+# .gitignore - Các file/thư mục không cần đưa lên Git
+# ============================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Các model đã huấn luyện (file nhị phân lớn - nên dùng Git LFS hoặc bỏ qua)
+models/*.pkl
+
+# File tạm thời
+temp*.txt
+*.tmp
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db

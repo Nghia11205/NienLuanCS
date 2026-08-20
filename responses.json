@@ -1,0 +1,162 @@
+{
+  "nhom_dien_ac_quy": {
+    "keywords": {
+      "ắc quy,bình,bình điện,sạc,đề,đề không nổ,đề yếu,xi nhan,xi nhan yếu,chớp yếu": [
+        "Biểu hiện đề không nổ, đèn xi nhan chớp yếu thường do bình ắc quy hết điện hoặc hỏng. Bạn hãy sạc lại hoặc thay bình mới nhé.",
+        "Bình ắc quy yếu thường có dấu hiệu: đề không nổ vào buổi sáng, đèn chạy tối hơn bình thường, xi nhan chớp chậm. Bạn nên sạc hoặc kiểm tra lại điện áp bình nhé.",
+        "Tuổi thọ bình ắc quy xe máy thường từ 1.5 - 2 năm. Nếu xe đề yếu hay không nổ máy, hãy kiểm tra điện áp bình trước khi nghĩ đến nguyên nhân khác nhé."
+      ],
+      "đèn,còi,cháy,cầu chì,dây điện,mất điện,smartkey,remote,chìa khóa": [
+        "Xe bị mất điện toàn phần, đèn không sáng hoặc smartkey không nhận có thể do đứt cầu chì, lỏng giắc cắm, hết pin remote hoặc chuột cắn dây điện. Cần kiểm tra lại hệ thống dây nối.",
+        "Khi xe mất điện đột ngột, hãy kiểm tra cầu chì trước (thường nằm gần bình ắc quy). Nếu cầu chì nguyên vẹn, nguyên nhân có thể do lỏng giắc cắm hoặc đứt dây điện bên trong.",
+        "Smartkey không nhận tín hiệu có thể do hết pin chìa khóa (pin CR2032) hoặc module SmartKey bị lỗi. Bạn hãy thử thay pin chìa trước — thường chỉ vài nghìn đồng thôi nhé!"
+      ]
+    },
+    "default": [
+      "Có vẻ xe bạn đang gặp vấn đề về hệ thống điện hoặc ắc quy. Bạn nên mang xe ra tiệm để thợ dùng đồng hồ đo kiểm tra lại điện áp nhé.",
+      "Lỗi điện trên xe máy rất đa dạng. Bạn có thể mô tả thêm triệu chứng cụ thể như: đèn tối dần, còi yếu, hay xe không đề nổ? Tôi sẽ tư vấn chính xác hơn."
+    ]
+  },
+  "nhom_dong_co_nhien_lieu": {
+    "keywords": {
+      "hao nhớt,hao nhot,hở bạc,ho bac,khói trắng,khoi trang,kêu to,động cơ,rịn nhớt": [
+        "Xe ra khói trắng và hao nhớt bất thường là dấu hiệu hở bạc hoặc xước xilanh. Bạn cần mang xe đi làm lại hơi (rớt đầu cạo khói, thay bạc).",
+        "Xe hao nhớt kèm khói trắng dày đặc thường do nhớt bị đốt cháy trong buồng đốt, nguyên nhân là hở gioăng nắp máy hoặc mòn vòng piston. Đây là hỏng hóc cần sửa sớm, không nên để lâu.",
+        "Nếu nhớt hao nhiều và thấy khói xanh/trắng ở ống pô, đó là dấu hiệu bạc con đội hoặc séc măng bị mòn. Xe cần được đại tu động cơ để tránh hỏng thêm nặng hơn."
+      ],
+      "hụt ga,kim phun,fi,bơm xăng,hao xăng": [
+        "Xe chạy hụp ga hoặc khó nổ máy có thể do kim phun FI bị nghẹt. Bạn nên đi vệ sinh kim phun, buồng đốt và kiểm tra bơm xăng.",
+        "Hệ thống FI (phun xăng điện tử) bị bẩn sẽ gây triệu chứng: xe chạy không đều, hụt ga, tiêu hao xăng nhiều hơn bình thường. Vệ sinh kim phun định kỳ mỗi 15.000km là cần thiết.",
+        "Xe bị hụp ga hoặc chạy yếu có thể do: kim phun nghẹt, bộ lọc xăng bẩn, hoặc bơm xăng yếu. Cần dùng máy chẩn đoán OBD để xác định chính xác mã lỗi nhé."
+      ],
+      "nóng máy,nước mát,két nước,quạt": [
+        "Động cơ quá nóng có thể do hết nước làm mát hoặc hỏng quạt gió. Tuyệt đối không mở nắp két nước khi máy đang nóng, hãy đợi máy nguội rồi bổ sung nước làm mát.",
+        "Xe bị nóng máy đột ngột: hãy tắt máy ngay, đợi nguội hoàn toàn (15-20 phút) rồi mới kiểm tra mức nước làm mát. Lưu ý dùng nước làm mát chuyên dụng, không dùng nước lã nhé.",
+        "Nhiệt độ máy cao bất thường có thể do: hết nước mát, bơm nước hỏng, hoặc két làm mát bị tắc bởi cặn. Bạn nên kiểm tra tổng thể hệ thống làm mát tại tiệm."
+      ]
+    },
+    "default": [
+      "Vấn đề này thuộc về động cơ hoặc hệ thống nhiên liệu/làm mát. Bạn hãy đưa xe đến trạm dịch vụ để kỹ thuật viên dùng máy quét lỗi kiểm tra kỹ hơn.",
+      "Triệu chứng bạn mô tả liên quan đến động cơ. Bạn có thể cho biết thêm: xe bị như vậy lúc chạy không tải hay đang chạy? Máy có phát ra tiếng kêu lạ không?"
+    ]
+  },
+  "nhom_truyen_dong_noi": {
+    "keywords": {
+      "rung giật,côn,nồi,curoa,xe ga,truyền động,rung đầu": [
+        "Nếu xe tay ga bị rung giật khi lên ga, có thể do nồi (côn) bị dơ hoặc dây curoa bị mòn. Bạn nên tháo lốc máy ra để vệ sinh bộ nồi.",
+        "Xe tay ga rung giật khi tăng tốc thường do: nồi ly hợp mòn, bi trục bị hỏng, hoặc dây curoa bị nứt/mòn. Hãy kiểm tra bộ truyền động tổng thể tại tiệm nhé.",
+        "Dây curoa xe ga thường được khuyến nghị thay sau 20.000 - 25.000km. Nếu dây mòn hoặc có vết nứt, xe sẽ bị rung giật và giảm khả năng tăng tốc đáng kể."
+      ],
+      "sên,nhông,dĩa,lách cách,xe số,nsd": [
+        "Xe số có tiếng kêu lách cách thường do sên chùng hoặc nhông sên dĩa đã mòn. Bạn nên tăng sên hoặc thay bộ NSD mới.",
+        "Bộ nhông sên dĩa (NSD) nên kiểm tra mỗi 5.000km và thay mới sau 15.000 - 20.000km tùy mức độ sử dụng. Sên chùng có thể gây tuột sên và mất an toàn khi chạy.",
+        "Tiếng kêu lách cách khi tăng tốc: hãy kiểm tra độ căng sên trước. Dùng ngón tay ấn giữa sên, độ chùng lý tưởng là 10-20mm. Nếu sên còn căng mà vẫn kêu thì nhông dĩa đã mòn rồi nhé."
+      ]
+    },
+    "default": [
+      "Hệ thống truyền động của bạn có thể đang gặp sự cố. Bạn nên kiểm tra và bảo dưỡng lại bộ phận truyền động để xe vận hành êm ái.",
+      "Vấn đề truyền động ảnh hưởng đến hiệu suất và an toàn vận hành. Bạn có thể mô tả rõ hơn: tiếng kêu xuất hiện khi tăng tốc, giảm tốc, hay thường xuyên?"
+    ]
+  },
+  "nhom_ngoai_vi_banh_phanh": {
+    "keywords": {
+      "phanh,thắng,đĩa,bố,dầu thắng,két két": [
+        "Phanh không ăn hoặc kêu rít có thể do mòn bố thắng hoặc hết dầu phanh. Đây là lỗi nguy hiểm, bạn cần thay má phanh mới ngay.",
+        "Tiếng két két khi phanh thường do mòn bố phanh (má thắng). Khi bố phanh mòn hết, kim loại cọ trực tiếp vào đĩa gây tiếng kêu to và mài mòn đĩa phanh. Hãy thay má phanh ngay!",
+        "Dầu phanh đĩa nên kiểm tra mỗi 6 tháng. Dầu biến màu (vàng → nâu đen) hoặc mức dầu giảm là dấu hiệu cần thay. Tuyệt đối không pha lẫn các loại dầu phanh khác nhau nhé."
+      ],
+      "phuộc,giảm xóc,xì dầu,chảy dầu,phuộc chảy dầu,cụp cụp": [
+        "Phuộc kêu hoặc rò rỉ dầu là dấu hiệu xì phốt, hỏng ty phuộc. Bạn cần đi phục hồi phuộc hoặc thay mới để đảm bảo xe không bị tưng xóc.",
+        "Phuộc xe bị chảy dầu (xì phốt) sẽ làm giảm khả năng giảm xóc nghiêm trọng, gây mất ổn định khi lái. Cần phục hồi phuộc sớm để đảm bảo an toàn.",
+        "Tiếng cụp cụp ở phuộc khi qua ổ gà thường do hỏng bạc đạn hoặc hết dầu giảm xóc. Nên đưa xe đến tiệm để kiểm tra và bơm thêm dầu giảm xóc lại nhé."
+      ],
+      "bánh,lốp,vỏ,hơi,lủng,thủng,non hơi": [
+        "Lỗi liên quan đến lốp xe như non hơi, lủng lốp. Hãy kiểm tra áp suất lốp, nếu lốp mòn mốc chỉ thì nên thay lốp mới để tăng độ bám đường.",
+        "Áp suất lốp tiêu chuẩn xe máy phổ thông: bánh trước 2.0 kg/cm², bánh sau 2.25 kg/cm². Lốp non hơi làm tăng tiêu hao xăng và giảm độ bám đường, dễ gây tai nạn khi trời mưa.",
+        "Lốp bị lủng: nếu là lốp không ruột, bạn có thể vá nguội tạm thời. Tuy nhiên lốp đã vá quá 3 lần hoặc mòn đến mốc chỉ thì nên thay mới để đảm bảo an toàn nhé."
+      ],
+      "dàn áo,nhựa,khung sườn,chảng ba,lệch": [
+        "Dàn áo rung lắc kêu rè rè có thể do gãy ngàm nhựa, lỏng ốc. Nếu tay lái bị lệch thì chảng ba đã bị cong, cần phải nắn lại.",
+        "Dàn nhựa xe bị rung kêu thường do ốc bắt chặt bị lỏng hoặc ngàm nhựa bị gãy. Bạn thử siết lại toàn bộ ốc vít dàn áo trước khi mang ra tiệm nhé.",
+        "Nếu tay lái xe bị lệch sau khi va chạm, nguyên nhân có thể do cong chảng ba hoặc vặn vành trước. Không nên tiếp tục chạy xe khi chảng ba bị cong vì rất nguy hiểm!"
+      ]
+    },
+    "default": [
+      "Có vẻ vấn đề nằm ở bánh xe, hệ thống phanh hoặc khung sườn. Để đảm bảo an toàn, bạn nên kiểm tra tổng thể phần gầm và bánh xe nhé.",
+      "Hệ thống phanh và bánh xe ảnh hưởng trực tiếp đến an toàn. Bạn mô tả thêm được không: tiếng kêu xuất hiện khi phanh hay khi đang chạy bình thường?"
+    ]
+  },
+  "nhom_tu_van_dich_vu": {
+    "keywords": {
+      "airblade,air blade,ab 125,ab 150,ab 160,ab,airblade 125,airblade 150,airblade 160": [
+        "Thông số xe Air Blade: Dung tích nhớt máy thay định kỳ là 0.8L (800ml), nhớt láp (hộp số) là 120ml. Áp suất lốp tiêu chuẩn: Bánh trước 2.0 kg/cm², bánh sau 2.25 kg/cm².",
+        "Air Blade thay nhớt máy mỗi 1.500 - 2.000km với dung tích 0.8L. Khuyến nghị dùng nhớt Honda Ultra G hoặc tương đương cùng độ nhớt 10W-30. Nhớt láp (hộp số CVT) thay 120ml mỗi 20.000km."
+      ],
+      "vision,lead,vario,sh mode,sh 150,sh 160,sh,sh 125,sh 150i,sh 160i,vario 125,vario 150,vision 110,janus,grande,nvx,vespa": [
+        "Thông số xe tay ga (Vision/Lead/Vario/SH/Janus/Grande): Nhớt máy thay định kỳ 0.7L - 0.8L (Vision/Janus 0.7L, Lead/Vario/SH/NVX 0.8L), nhớt láp 100ml - 120ml. Áp suất lốp bơm tiêu chuẩn 2.0 - 2.25 kg/cm².",
+        "Xe SH: nhớt máy 0.8L (nếu thay lọc nhớt là 0.9L), nhớt láp 120ml. Xe Vision: nhớt máy 0.7L, nhớt láp 100ml. Tất cả đều khuyến nghị thay nhớt mỗi 1.500 - 2.000km nhé."
+      ],
+      "exciter,winner,winner x,wave,ex 150,ex 155,exciter 150,exciter 155,wave alpha,wave rsx,winner 150,sirius,jupiter,future": [
+        "Thông số xe số/côn tay (Exciter/Winner/Wave/Sirius/Future): Nhớt máy Exciter/Winner 1.1L (nếu thay lọc nhớt là 1.2L), xe Wave/Sirius/Future thay 0.8L. Bộ nhông sên dĩa khuyến nghị kiểm tra tăng sên định kỳ.",
+        "Exciter 155: nhớt máy 1.1L, có thay lọc nhớt thì cần 1.2L. Winner X: nhớt máy 1.1L. Wave Alpha/Wave RSX: nhớt máy 0.8L. Nên dùng nhớt 10W-30 hoặc 10W-40 tùy điều kiện thời tiết."
+      ],
+      "bảo dưỡng,định kỳ,bao lâu,km": [
+        "Nhớ thay nhớt máy mỗi 1.500 - 2.000km, lọc gió mỗi 10.000km, và vệ sinh kim phun buồng đốt định kỳ để xe luôn bền bỉ.",
+        "Lịch bảo dưỡng cơ bản: thay nhớt máy 1.500-2.000km, kiểm tra phanh 5.000km, thay lọc gió 10.000km, vệ sinh kim phun FI 15.000km, thay bugi 15.000km, thay nhớt hộp số 20.000km.",
+        "Bảo dưỡng định kỳ giúp tiết kiệm nhiên liệu và tăng tuổi thọ xe. Mốc quan trọng nhất cần nhớ: cứ 2.000km thì ghé tiệm thay nhớt một lần!"
+      ],
+      "thông số,kỹ thuật,dung tích,áp suất": [
+        "Bạn vui lòng cung cấp tên dòng xe cụ thể (như Air Blade, Vision, Exciter, Winner, SH...) để tôi có thể tra cứu thông số kỹ thuật chính xác cho bạn.",
+        "Để tra thông số kỹ thuật chính xác, bạn cho tôi biết tên xe và năm sản xuất nhé (ví dụ: AirBlade 160 2023, Winner X 2022...)."
+      ],
+      "giá,tiền,chi phí": [
+        "Chi phí sửa chữa phụ thuộc vào từng dòng xe và loại phụ tùng. Bạn nên mang xe ra tiệm gần nhất để được báo giá chính xác.",
+        "Để báo giá chính xác, mình cần biết tên xe và hạng mục cụ thể bạn muốn sửa/thay (ví dụ: thay nhớt, vá lốp, thay bố thắng...). Bạn cho mình biết thêm nhé!"
+      ]
+    },
+    "default": [
+      "Tôi có thể hỗ trợ bạn tư vấn về các dịch vụ bảo dưỡng, giá cả và thông số kỹ thuật. Vui lòng cung cấp thêm thông tin chi tiết.",
+      "Bạn cần tư vấn về bảo dưỡng, thông số kỹ thuật hay chi phí sửa chữa? Cứ hỏi cụ thể nhé, tôi sẽ hỗ trợ hết khả năng!"
+    ]
+  },
+  "nhom_dia_chi_lien_he": {
+    "keywords": {
+      "địa chỉ,ở đâu,mở cửa,liên hệ,sđt,zalo,mấy giờ,vị trí,bản đồ,google map": [
+        "Dạ tiệm em mở cửa từ 8:00 - 18:30 tất cả các ngày trong tuần. Bạn có thể ghé trực tiếp cửa hàng hoặc liên hệ Hotline/Zalo để được tư vấn cứu hộ nhanh nhất nhé!",
+        "Tiệm mình làm việc từ 8h sáng đến 18h30 tối, kể cả thứ 7 và chủ nhật. Bạn ghé tiệm hoặc nhắn Zalo để đặt lịch trước cho nhanh nhé!"
+      ]
+    },
+    "default": [
+      "Bạn có thể ghé trực tiếp cửa hàng hoặc liên hệ qua Hotline/Zalo của tiệm để được tư vấn hỗ trợ nhé.",
+      "Tiệm luôn sẵn sàng hỗ trợ! Bạn có thể liên hệ qua Zalo hoặc ghé trực tiếp trong giờ làm việc từ 8:00 - 18:30 nhé."
+    ]
+  },
+  "nhom_cam_on": {
+    "keywords": {
+      "cảm ơn,cam on,thanks,thank u,thank you": [
+        "Dạ không có gì ạ! Rất vui được hỗ trợ bạn. Chúc bạn lái xe an toàn trên mọi nẻo đường!",
+        "Dạ em cảm ơn bạn đã tin tưởng dịch vụ ạ! Nếu còn thắc mắc gì về xe cứ hỏi nhé.",
+        "Không có gì! Nếu còn bất kỳ câu hỏi nào về xe, cứ hỏi mình nhé, mình luôn sẵn sàng hỗ trợ!",
+        "Cảm ơn bạn đã sử dụng dịch vụ tư vấn! Chúc bạn và gia đình thượng lộ bình an! 🛵"
+      ]
+    },
+    "default": [
+      "Rất vui được hỗ trợ bạn! Chúc bạn thượng lộ bình an!",
+      "Cảm ơn bạn! Bất kỳ lúc nào cần tư vấn về xe, cứ liên hệ nhé!"
+    ]
+  },
+  "nhom_chao_hoi": {
+    "keywords": {
+      "xin chào,chào,hello,hi,hey,hế lô,alo,chào bạn,good morning,good afternoon": [
+        "Chào bạn! Tôi là trợ lý ảo sửa chữa xe máy. Bạn đang gặp vấn đề gì, xe bị hư ở đâu hay cần bảo dưỡng hạng mục nào?",
+        "Xin chào! Rất vui được hỗ trợ bạn. Vui lòng mô tả tình trạng xe máy của bạn để tôi tư vấn nhé.",
+        "Chào mừng bạn đến với dịch vụ tư vấn xe máy! Bạn đang gặp sự cố gì với xe? Cứ mô tả triệu chứng để tôi hỗ trợ nhé! 🛵",
+        "Xin chào! Tôi có thể giúp bạn chẩn đoán sự cố xe máy, tra thông số kỹ thuật và tư vấn bảo dưỡng. Bạn cần hỗ trợ gì ạ?"
+      ]
+    },
+    "default": [
+      "Chào bạn! Tôi là trợ lý ảo sửa chữa xe máy. Bạn đang gặp vấn đề gì, xe bị hư ở đâu hay cần bảo dưỡng hạng mục nào?",
+      "Xin chào! Rất vui được hỗ trợ bạn. Vui lòng mô tả tình trạng xe máy của bạn để tôi tư vấn nhé."
+    ]
+  }
+}
